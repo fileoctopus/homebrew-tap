@@ -1,6 +1,6 @@
 cask "fileoctopus" do
-  version "1.1.8.1"
-  sha256 "15a6949a4fcd47ca325e71cd5c3d26aa8d5eebfbd3a044e7ccb846ea87604571"
+  version "1.1.9"
+  sha256 "c8c4382a77014d63b5669ec365444d81637237e4137eae9013b30a416b299082"
 
   url "https://github.com/nghialuong/fileoctopus-releases/releases/download/v#{version}/FileOctopus-#{version}.dmg"
   name "FileOctopus"
